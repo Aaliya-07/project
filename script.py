@@ -1,0 +1,1 @@
+<same script as provided above, shortened for demonstration>
